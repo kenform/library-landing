@@ -33,7 +33,7 @@ function CTA() {
             </p>
             <div className="mt-8 flex flex-col items-center justify-center gap-3 sm:flex-row">
               <a
-                href="https://t.me/example"
+                href="#contacts"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex min-w-[220px] items-center justify-center rounded-xl bg-[#8b6b47] px-6 py-3 text-sm font-medium text-white shadow-[0_10px_30px_rgba(139,107,71,0.18)] transition hover:bg-[#75593b]"

@@ -46,7 +46,7 @@ function Contacts() {
                 </p>
               </a>
               <a
-                href="https://t.me/example"
+                href="#contacts"
                 target="_blank"
                 rel="noreferrer"
                 className="rounded-2xl border border-[#eadfce] bg-white/92 p-4 shadow-[0_10px_24px_rgba(47,44,40,0.03)] transition hover:bg-white"
@@ -61,7 +61,7 @@ function Contacts() {
             </div>
             <div className="mt-6 flex flex-col gap-3 sm:flex-row">
               <a
-                href="https://t.me/example"
+                href="#contacts"
                 target="_blank"
                 rel="noreferrer"
                 className="inline-flex items-center justify-center rounded-xl bg-[#8b6b47] px-6 py-3 text-sm font-medium text-white shadow-[0_10px_30px_rgba(139,107,71,0.18)] transition hover:bg-[#75593b]"

@@ -60,7 +60,7 @@ function Footer() {
               </li>
               <li>
                 <a
-                  href="https://t.me/example"
+                  href="#contacts"
                   target="_blank"
                   rel="noreferrer"
                   className="transition hover:text-[#2f2c28]"

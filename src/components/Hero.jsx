@@ -59,45 +59,57 @@ function Hero() {
           <div className="relative">
             <div className="absolute -left-8 top-10 hidden h-28 w-28 rounded-full bg-[#8b6b47]/10 blur-3xl sm:block" />
             <div className="absolute -right-8 bottom-10 hidden h-32 w-32 rounded-full bg-white/60 blur-3xl sm:block" />
-            <div className="overflow-hidden rounded-[28px] border border-[#e7dccd] bg-white/70 p-4 shadow-[0_24px_70px_rgba(47,44,40,0.08)] backdrop-blur-sm sm:p-5">
-              <div className="relative overflow-hidden rounded-[24px] border border-[#ede2d3] bg-gradient-to-br from-[#fffaf4] via-[#f4eadc] to-[#e8dccd]">
-                <div className="aspect-[4/4.85] w-full">
+            <div className="overflow-hidden rounded-[30px] border border-[#e7dccd] bg-white/72 p-4 shadow-[0_24px_70px_rgba(47,44,40,0.08)] backdrop-blur-sm sm:p-5">
+              <div className="relative overflow-hidden rounded-[26px] border border-[#ede2d3] bg-gradient-to-br from-[#fffaf4] via-[#f4eadc] to-[#e8dccd]">
+                <div className="aspect-[4/4.9] w-full">
                   <div className="relative h-full w-full overflow-hidden">
                     <div className="absolute inset-0 bg-[radial-gradient(circle_at_top,rgba(139,107,71,0.14),transparent_34%)]" />
-                    <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(255,255,255,0.72),transparent_38%)]" />
-                    <div className="absolute -left-10 top-10 h-44 w-44 rounded-full bg-[#8b6b47]/10 blur-3xl" />
+                    <div className="absolute inset-0 bg-[linear-gradient(135deg,rgba(255,255,255,0.74),transparent_38%)]" />
+                    <div className="absolute -left-10 top-8 h-44 w-44 rounded-full bg-[#8b6b47]/10 blur-3xl" />
                     <div className="absolute right-0 top-0 h-52 w-52 rounded-full bg-white/50 blur-3xl" />
-                    <div className="absolute inset-x-0 bottom-0 h-36 bg-gradient-to-t from-[#dacdb9]/80 to-transparent" />
-                    <div className="absolute left-5 top-5 rounded-full border border-[#dccdbb] bg-white/75 px-3 py-1.5 text-[11px] uppercase tracking-[0.18em] text-[#8b6b47] backdrop-blur-sm sm:left-6 sm:top-6">
-                      Reading space
+                    <div className="absolute inset-x-0 bottom-0 h-40 bg-gradient-to-t from-[#dacdb9]/85 to-transparent" />
+                    <div className="absolute left-5 top-5 rounded-full border border-[#dccdbb] bg-white/80 px-3 py-1.5 text-[11px] uppercase tracking-[0.18em] text-[#8b6b47] backdrop-blur-sm sm:left-6 sm:top-6">
+                      Тихое пространство
                     </div>
-                    <div className="absolute right-5 top-5 rounded-2xl border border-[#e3d6c6] bg-white/80 px-4 py-3 text-right shadow-[0_10px_25px_rgba(47,44,40,0.05)] backdrop-blur-sm sm:right-6 sm:top-6">
+                    <div className="absolute right-5 top-5 rounded-2xl border border-[#e3d6c6] bg-white/85 px-4 py-3 text-right shadow-[0_10px_25px_rgba(47,44,40,0.05)] backdrop-blur-sm sm:right-6 sm:top-6">
                       <p className="text-[10px] uppercase tracking-[0.18em] text-[#8e8376]">
-                        Статус
+                        Сегодня
                       </p>
                       <p className="mt-1 text-sm font-medium text-[#8b6b47]">
-                        Открыто сегодня
+                        Открыто до 21:00
                       </p>
                     </div>
-                    <div className="absolute left-8 top-14 h-36 w-16 rounded-[10px] bg-[#d7c2a7] shadow-[0_16px_30px_rgba(47,44,40,0.08)]" />
-                    <div className="absolute left-20 top-10 h-40 w-14 rounded-[10px] bg-[#b58f68] shadow-[0_16px_30px_rgba(47,44,40,0.1)]" />
-                    <div className="absolute left-32 top-16 h-32 w-16 rounded-[10px] bg-[#8b6b47] shadow-[0_16px_30px_rgba(47,44,40,0.12)]" />
-                    <div className="absolute left-48 top-12 h-38 w-14 rounded-[10px] bg-[#cdb69b] shadow-[0_16px_30px_rgba(47,44,40,0.08)]" />
-                    <div className="absolute right-8 top-[34%] h-40 w-44 rounded-[32px] border border-white/70 bg-white/55 shadow-[0_18px_40px_rgba(47,44,40,0.08)] backdrop-blur-sm" />
-                    <div className="absolute right-24 top-[30%] h-12 w-12 rounded-full border border-white/70 bg-[#f7f1e7] shadow-[0_10px_20px_rgba(47,44,40,0.06)]" />
-                    <div className="absolute bottom-6 left-6 right-6 grid gap-3 sm:grid-cols-[1.15fr_0.85fr]">
-                      <div className="rounded-2xl border border-[#eadfce] bg-[#fffaf4]/80 px-4 py-4 shadow-[0_12px_28px_rgba(47,44,40,0.05)] backdrop-blur-sm">
-                        <p className="text-[10px] uppercase tracking-[0.18em] text-[#8e8376]">
-                          Ближайшее событие
-                        </p>
-                        <p className="mt-2 text-base font-medium text-[#2f2c28] sm:text-lg">
-                          Книжный клуб в субботу
-                        </p>
+                    <div className="absolute left-8 top-16 h-36 w-[52px] rounded-[12px] bg-[#d7c2a7] shadow-[0_18px_30px_rgba(47,44,40,0.08)]" />
+                    <div className="absolute left-[84px] top-10 h-42 w-[46px] rounded-[12px] bg-[#b58f68] shadow-[0_18px_30px_rgba(47,44,40,0.1)]" />
+                    <div className="absolute left-[136px] top-[72px] h-32 w-[54px] rounded-[12px] bg-[#8b6b47] shadow-[0_18px_30px_rgba(47,44,40,0.12)]" />
+                    <div className="absolute left-[194px] top-[52px] h-36 w-[46px] rounded-[12px] bg-[#cdb69b] shadow-[0_18px_30px_rgba(47,44,40,0.08)]" />
+                    <div className="absolute left-8 top-14 h-1 w-[180px] rounded-full bg-white/25" />
+                    <div className="absolute left-[74px] top-20 h-1 w-[112px] rounded-full bg-white/20" />
+                    <div className="absolute right-8 top-[29%] h-44 w-44 rounded-[34px] border border-white/70 bg-white/55 shadow-[0_22px_44px_rgba(47,44,40,0.08)] backdrop-blur-sm" />
+                    <div className="absolute right-24 top-[26%] h-12 w-12 rounded-full border border-white/70 bg-[#f7f1e7] shadow-[0_10px_20px_rgba(47,44,40,0.06)]" />
+                    <div className="absolute right-[70px] top-[37%] h-[2px] w-16 rounded-full bg-[#cbb59b]/50" />
+                    <div className="absolute right-[70px] top-[43%] h-[2px] w-24 rounded-full bg-[#cbb59b]/35" />
+                    <div className="absolute bottom-6 left-6 right-6 grid gap-3 sm:grid-cols-[1.18fr_0.82fr]">
+                      <div className="rounded-2xl border border-[#eadfce] bg-[#fffaf4]/82 px-4 py-4 shadow-[0_12px_28px_rgba(47,44,40,0.05)] backdrop-blur-sm">
+                        <div className="flex items-start justify-between gap-3">
+                          <div>
+                            <p className="text-[10px] uppercase tracking-[0.18em] text-[#8e8376]">
+                              Ближайшее событие
+                            </p>
+                            <p className="mt-2 text-base font-medium text-[#2f2c28] sm:text-lg">
+                              Книжный клуб в субботу
+                            </p>
+                          </div>
+                          <span className="rounded-full border border-[#e4d8c8] bg-white/80 px-2.5 py-1 text-[10px] uppercase tracking-[0.18em] text-[#8b6b47]">
+                            18:30
+                          </span>
+                        </div>
                         <p className="mt-2 text-sm leading-6 text-[#5f5952]">
-                          Небольшая встреча для тех, кто любит обсуждать хорошие книги.
+                          Небольшая встреча для тех, кто любит обсуждать хорошие
+                          книги и делиться находками.
                         </p>
                       </div>
-                      <div className="rounded-2xl border border-[#e4d8c8] bg-white/80 px-4 py-4 text-left shadow-[0_12px_28px_rgba(47,44,40,0.05)] backdrop-blur-sm sm:text-right">
+                      <div className="rounded-2xl border border-[#e4d8c8] bg-white/82 px-4 py-4 text-left shadow-[0_12px_28px_rgba(47,44,40,0.05)] backdrop-blur-sm sm:text-right">
                         <p className="text-[10px] uppercase tracking-[0.18em] text-[#8e8376]">
                           Формат
                         </p>
@@ -105,14 +117,14 @@ function Hero() {
                           Чтение / Учёба
                         </p>
                         <p className="mt-2 text-sm leading-6 text-[#5f5952]">
-                          Спокойный ритм, удобные места и живая культурная среда.
+                          Спокойный ритм, мягкий свет и современная культурная среда.
                         </p>
                       </div>
                     </div>
                   </div>
                 </div>
               </div>
-              <div className="mt-4 flex items-center justify-between gap-4 rounded-2xl border border-[#eadfce] bg-[#fffaf4]/80 px-4 py-4 sm:px-5">
+              <div className="mt-4 flex items-center justify-between gap-4 rounded-2xl border border-[#eadfce] bg-[#fffaf4]/82 px-4 py-4 sm:px-5">
                 <div>
                   <p className="text-xs uppercase tracking-[0.18em] text-[#8e8376]">
                     Пространство
@@ -121,7 +133,7 @@ function Hero() {
                     Книги, тишина и живая культурная среда
                   </p>
                 </div>
-                <div className="shrink-0 rounded-2xl border border-[#e4d8c8] bg-white/80 px-4 py-3 text-right">
+                <div className="shrink-0 rounded-2xl border border-[#e4d8c8] bg-white/85 px-4 py-3 text-right">
                   <p className="text-xs uppercase tracking-[0.18em] text-[#8e8376]">
                     Ритм
                   </p>
